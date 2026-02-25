@@ -1,0 +1,6 @@
+customer_id,full_name,email,country,created_at
+1,Jay Mehta,jay@example.com,CA,2025-01-01
+2,Ana Patel,ana@example.com,CA,2025-01-15
+3,Sam Lee,sam@example.com,US,2025-02-01
+3,Sam Lee,sam@example.com,US,2025-02-01
+4,,bad_email,CA,2025-02-10
